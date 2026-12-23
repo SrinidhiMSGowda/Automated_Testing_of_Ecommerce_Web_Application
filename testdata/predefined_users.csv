@@ -1,0 +1,7 @@
+username,expected_result,expected_error,trait
+standard_user,success,,normal
+locked_out_user,denied,"Epic sadface: Sorry, this user has been locked out.",
+problem_user,success,,broken_images
+performance_glitch_user,success,,slow_login
+error_user,success,,cannot_add_all_products
+visual_user,success,,wrong_prices

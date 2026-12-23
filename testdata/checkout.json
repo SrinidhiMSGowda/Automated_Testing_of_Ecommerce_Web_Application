@@ -1,0 +1,8 @@
+{
+  "valid_customer": {"first_name": "Test", "last_name": "Customer", "postal_code": "560001"},
+  "invalid_customers": [
+    {"case": "missing_first_name", "first_name": "", "last_name": "Customer", "postal_code": "560001", "expected_error": "Error: First Name is required"},
+    {"case": "missing_last_name", "first_name": "Test", "last_name": "", "postal_code": "560001", "expected_error": "Error: Last Name is required"},
+    {"case": "missing_postal_code", "first_name": "Test", "last_name": "Customer", "postal_code": "", "expected_error": "Error: Postal Code is required"}
+  ]
+}

@@ -1,0 +1,30 @@
+scenario,keyword,target,value
+login_and_logout,open_application,,
+login_and_logout,type_text,LoginPage.USERNAME,standard_user
+login_and_logout,type_text,LoginPage.PASSWORD,secret_sauce
+login_and_logout,click,LoginPage.LOGIN_BUTTON,
+login_and_logout,verify_url_contains,,inventory.html
+login_and_logout,verify_visible,Header.CART_LINK,
+login_and_logout,open_menu,,
+login_and_logout,verify_visible,Header.LOGOUT_LINK,
+login_and_logout,click,Header.LOGOUT_LINK,
+login_and_logout,verify_visible,LoginPage.LOGIN_BUTTON,
+locked_out_user_is_denied,open_application,,
+locked_out_user_is_denied,type_text,LoginPage.USERNAME,locked_out_user
+locked_out_user_is_denied,type_text,LoginPage.PASSWORD,secret_sauce
+locked_out_user_is_denied,click,LoginPage.LOGIN_BUTTON,
+locked_out_user_is_denied,verify_text_contains,LoginPage.ERROR_MESSAGE,locked out
+buy_one_product,open_application,,
+buy_one_product,type_text,LoginPage.USERNAME,standard_user
+buy_one_product,type_text,LoginPage.PASSWORD,secret_sauce
+buy_one_product,click,LoginPage.LOGIN_BUTTON,
+buy_one_product,add_product,,Sauce Labs Backpack
+buy_one_product,verify_text_contains,Header.CART_BADGE,1
+buy_one_product,click,Header.CART_LINK,
+buy_one_product,click,CartPage.CHECKOUT_BUTTON,
+buy_one_product,type_text,CheckoutPage.FIRST_NAME,Test
+buy_one_product,type_text,CheckoutPage.LAST_NAME,Customer
+buy_one_product,type_text,CheckoutPage.POSTAL_CODE,560001
+buy_one_product,click,CheckoutPage.CONTINUE_BUTTON,
+buy_one_product,click,CheckoutPage.FINISH_BUTTON,
+buy_one_product,verify_text_contains,CheckoutPage.COMPLETE_HEADER,Thank you for your order!

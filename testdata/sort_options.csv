@@ -1,0 +1,5 @@
+option,field,descending
+Name (A to Z),name,no
+Name (Z to A),name,yes
+Price (low to high),price,no
+Price (high to low),price,yes
